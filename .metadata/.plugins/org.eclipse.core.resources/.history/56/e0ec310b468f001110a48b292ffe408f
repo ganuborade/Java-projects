@@ -1,0 +1,51 @@
+package com.treeset;
+
+import java.util.HashSet;
+import java.util.Objects;
+import java.util.TreeSet;
+
+public class TreeeSetEmp 
+{
+	public static void main(String[] args) 
+	{
+		TreeSet<Emp> set=new TreeSet<>((Emp e1,Emp e2)->e1.sal-e2.sal);
+		
+		set.add(new Emp(101, "Puja", 4000));
+		set.add(new Emp(102, "hari", 6000));
+		set.add(new Emp(103, "ram", 7000));
+		set.add(new Emp(104, "syam", 3000));
+		set.add(new Emp(101, "rockya", 10000));
+		
+		System.out.println(set);	
+		
+		
+		
+	}
+}
+class Emp
+{
+	int id;
+	String name;
+	double sal;
+	public Emp(int id, String name, double sal) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.sal = sal;
+	}
+	@Override
+	public int hashCode() {
+		return Objects.hash(id);
+	}
+	@Override
+	public boolean equals(Object obj) {
+		
+		Emp other = (Emp) obj;
+		return this.id == other.id ;
+	}
+	@Override
+	public String toString() {
+		return "Emp [id=" + id + ", name=" + name + ", sal=" + sal + "]";
+	}
+	
+}

@@ -1,0 +1,20 @@
+package com.que;
+
+import java.util.ArrayDeque;
+
+public class ArrayDque 
+{
+	public static void main(String[] args) 
+	{
+		ArrayDeque<Integer> ad=new ArrayDeque<Integer>();
+		ad.add(60);
+		ad.add(20);
+		ad.add(30);
+		ad.add(50);
+		ad.add(20);
+		System.out.println(ad.poll());
+		System.out.println(ad);
+		
+	}
+
+}

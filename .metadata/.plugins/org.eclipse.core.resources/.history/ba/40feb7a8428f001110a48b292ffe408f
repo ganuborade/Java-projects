@@ -1,0 +1,15 @@
+package com.treeset;
+
+import java.util.Arrays;
+import java.util.TreeSet;
+
+public class treeStDemo 
+{
+	public static void main(String[] args) {
+		
+		TreeSet<Integer> tree=new TreeSet<>(Arrays.asList(1,2,3,4));
+		
+		System.out.println(tree.higher(3));
+	}
+
+}

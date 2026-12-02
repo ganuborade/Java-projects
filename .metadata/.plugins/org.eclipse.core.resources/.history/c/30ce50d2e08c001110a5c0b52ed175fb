@@ -1,0 +1,24 @@
+
+import java.util.Map;
+import java.util.TreeMap;
+
+public class LamdaInTreeMAp 
+{
+	public static void main(String[] args) 
+	{  
+		TreeMap<String,Integer> tm=new TreeMap<String,Integer> ((o1,o2)->o1.compareTo(o2));
+		//treemap is alredy sorted in asending order
+		tm.put("three",3);
+		tm.put("One",1);
+		tm.put("Four",4);
+		tm.put( "Two",2);
+		
+		for(Map.Entry<String, Integer> e:tm.entrySet())
+		{
+			System.out.println(e);
+		}
+		
+		System.out.println(tm);
+	}
+
+}

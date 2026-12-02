@@ -1,0 +1,56 @@
+package com.que;
+
+import java.util.Objects;
+import java.util.PriorityQueue;
+
+public class proQuoppsQs1 
+{
+	public static void main(String[] args) 
+	{
+		
+		
+	}
+
+}
+class HospitalService
+{
+	PriorityQueue<Patient> queue;
+
+	public HospitalService(PriorityQueue<Patient> queue) {
+		
+		queue = new PriorityQueue<Patient> ((o1,o2)->o2.getServity()-o1.getServity());
+	}
+	
+}
+class Patient
+{
+	private int id;
+	private String name;
+	private int servity;
+	private long time;
+	public Patient(int id, String name, int servity, long time) 
+	{		
+		this.id = id;
+		this.name = name;
+		this.servity = servity;
+		this.time = time;
+	}
+	
+	public int getId() {
+		return id;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public int getServity() {
+		return servity;
+	}
+
+	public long getTime() {
+		return time;
+	}
+	
+	
+}

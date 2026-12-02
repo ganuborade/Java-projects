@@ -1,0 +1,100 @@
+1:28:16 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:28:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:28:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:28:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:28:16 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:28:16 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:28:16 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+1:28:16 Tab37 FinishNav218 ERR_ABORTED
+1:28:16 Tab37 RenderProcessGone
+1:28:16 Microsoft.UnloadController.ClearUnloadState
+1:28:16 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:28:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:28:16 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:28:16 Browser37 Close Tab37 at 0
+1:28:16 Microsoft.UnloadController.ClearUnloadState
+1:28:16 Tab37 WebContentsDestroyed
+1:28:16 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:28:16 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:16 Microsoft.Shutdown.OnWindowClosing
+1:28:16 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:28:16 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:16 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+1:28:16 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+1:28:16 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:28:16 Widget Closed: BrowserWidget
+1:28:16 Microsoft.UnloadController.TabStripEmpty
+1:28:16 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:16 Microsoft.Shutdown.OnWindowClosing
+1:28:16 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:28:16 Microsoft.Browser_Removed
+1:28:17 Microsoft.NewBrowser_Popup
+1:28:17 Microsoft.BrowserList.AddBrowser
+1:28:17 Browser38 Insert active Tab38 at 0
+1:28:17 Tab38 StartNav219 #auto_toplevel
+1:28:17 Tab38 StartNav220 #typed
+1:28:17 Tab38 FinishNav219
+1:28:17 Tab38 PageLoad
+1:28:17 Tab38 FinishNav220
+1:28:17 Tab38 PageLoad
+1:28:20 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:28:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+1:28:20 Microsoft.Shutdown.OnWindowClosing
+1:28:20 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:28:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:20 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+1:28:20 Microsoft.Shutdown.TabStripModel.CloseTabs
+1:28:20 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:28:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:28:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:28:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:28:20 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:28:20 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:28:20 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+1:28:20 Tab38 RenderProcessGone
+1:28:20 Microsoft.UnloadController.ClearUnloadState
+1:28:20 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:28:20 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:28:20 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:28:20 Browser38 Close Tab38 at 0
+1:28:20 Microsoft.UnloadController.ClearUnloadState
+1:28:20 Tab38 WebContentsDestroyed
+1:28:20 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:28:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:20 Microsoft.Shutdown.OnWindowClosing
+1:28:20 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:28:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:20 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+1:28:20 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+1:28:20 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:28:20 Widget Closed: BrowserWidget
+1:28:20 Microsoft.UnloadController.TabStripEmpty
+1:28:20 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:28:20 Microsoft.Shutdown.OnWindowClosing
+1:28:20 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:28:20 Microsoft.Browser_Removed
+1:30:11 Microsoft.NewBrowser_Popup
+1:30:11 Microsoft.BrowserList.AddBrowser
+1:30:12 Browser39 Insert active Tab39 at 0
+1:30:12 Tab39 StartNav221 #auto_toplevel
+1:30:12 Tab39 StartNav222 #typed
+1:30:12 Tab39 StartNav223 #typed
+1:30:12 Tab39 FinishNav221
+1:30:12 Tab39 PageLoad
+1:30:12 Tab39 FinishNav222
+1:30:12 Tab39 PageLoad
+1:30:12 Tab39 FinishNav223
+1:30:12 Tab39 PageLoad
+1:30:14 Tab39 StartNav224 #typed
+1:30:14 Tab39 FinishNav224
+1:30:14 Tab39 PageLoad
+1:30:18 Tab39 StartNav225 #typed
+1:30:18 Tab39 FinishNav225
+1:30:18 Tab39 PageLoad
+1:30:19 Tab39 StartNav226 #typed
+1:30:19 Tab39 FinishNav226
+1:30:19 Tab39 PageLoad
+1:30:21 Tab39 StartNav227 #typed
+1:30:21 Tab39 FinishNav227
+1:30:21 Tab39 PageLoad
+1:30:23 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

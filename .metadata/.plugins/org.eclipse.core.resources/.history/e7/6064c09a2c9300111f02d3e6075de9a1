@@ -1,0 +1,19 @@
+package com.iosream;
+
+import java.io.Serializable;
+
+public class CustomizedSerilizationEc 
+{
+	public static void main(String[] args) 
+	{
+		
+		
+	}
+
+}
+class Account implements Serializable
+{
+	public String userName="Bhaskar";
+	public String password="Rajat";
+	
+}

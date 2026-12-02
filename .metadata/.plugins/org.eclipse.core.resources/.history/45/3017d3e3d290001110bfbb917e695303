@@ -1,0 +1,68 @@
+package com.que;
+
+import java.util.PriorityQueue;
+
+public class JobShedulerPriQs 
+{
+	public static void main(String[] args) 
+	{
+		JobSheduler naresh=new JobSheduler();
+		
+		
+	}
+
+}
+class JobSheduler
+{
+	PriorityQueue<Job> queue;
+	
+	public JobSheduler()
+	{
+		queue=new PriorityQueue<Job>((o1,o2)->
+		{
+			if(o1.getPriority()==o2.getPriority())
+			{
+				return o1.getExcutiontime()-o2.getExcutiontime();
+			}
+			return o2.getPriority()-o1.getPriority();
+		});
+	}
+	
+	public void addJob(Job j)
+	{
+		System.out.println("job name to added is "+j.getJobname());
+		queue.add(j);
+	}
+}
+class Job
+{
+	private int jobid;
+	private String jobname;
+	private int priority;
+	private int excutiontime;
+	public Job(int jobid, String jobname, int priority, int excutiontime) {
+		super();
+		this.jobid = jobid;
+		this.jobname = jobname;
+		this.priority = priority;
+		this.excutiontime = excutiontime;
+	}
+	@Override
+	public String toString() {
+		return "Job [jobid=" + jobid + ", jobname=" + jobname + ", priority=" + priority + ", excutiontime="
+				+ excutiontime + "]";
+	}
+	public int getJobid() {
+		return jobid;
+	}
+	public String getJobname() {
+		return jobname;
+	}
+	public int getPriority() {
+		return priority;
+	}
+	public int getExcutiontime() {
+		return excutiontime;
+	}
+	
+}

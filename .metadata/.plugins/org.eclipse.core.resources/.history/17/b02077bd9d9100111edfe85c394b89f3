@@ -1,0 +1,28 @@
+package com.iosream;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class FileInputStreamDemo 
+{
+	public static void main(String[] args) {
+		
+		try {
+			File file=new File("F:\\ioStreamDemos\\fileInputStream.txt");
+			
+			FileInputStream fis=new FileInputStream(file);
+			int ch;
+			while( (ch=fis.read())!=1)
+			{
+				
+			}
+			
+			
+		} catch (FileNotFoundException e) {
+		
+			e.printStackTrace();
+		}
+	}
+
+}

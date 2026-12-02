@@ -1,0 +1,48 @@
+package com.que;
+
+import java.util.Objects;
+
+public class proQuoppsQs1 
+{
+	public static void main(String[] args) 
+	{
+		
+		
+	}
+
+}
+class Patient
+{
+	int id;
+	String name;
+	String servity;
+	long time;
+	public Patient(int id, String name, String servity, long time) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.servity = servity;
+		this.time = time;
+	}
+	
+	@Override
+	public String toString() {
+		return "Patient [id=" + id + ", name=" + name + ", servity=" + servity + ", time=" + time + "]";
+	}
+	
+	@Override
+	public int hashCode() {
+		return Objects.hash(id, name, servity, time);
+	}
+	
+	@Override
+	public boolean equals(Object obj) 
+	{
+		
+		Patient other = (Patient) obj;
+		return id == other.id && Objects.equals(name, other.name) && Objects.equals(servity, other.servity)
+				&& time == other.time;
+	}
+	
+	
+}

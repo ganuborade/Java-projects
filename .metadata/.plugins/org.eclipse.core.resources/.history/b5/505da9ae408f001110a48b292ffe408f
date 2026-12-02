@@ -1,0 +1,51 @@
+package com.HashSet;
+
+import java.util.HashSet;
+import java.util.Objects;
+
+public class StudentSet 
+{
+	public static void main(String[] args) 
+	{
+		
+		HashSet<Student> set=new HashSet<>();
+		
+		set.add(new Student(11, "Puja", "me",6.6));
+		set.add(new Student(12, "hari", "it",9.5));
+		set.add(new Student(13, "ram", "mc",8.5));
+		set.add(new Student(14, "syam", "ece",7.5));
+		set.add(new Student(15, "rockya", "cse",6.3));
+		
+		System.out.println(set);
+	}
+
+}
+class Student
+{
+	int roll;
+	String name;
+	String branch;
+	double cgpa;
+	public Student(int roll, String name, String branch, double cgpa) {
+		super();
+		this.roll = roll;
+		this.name = name;
+		this.branch = branch;
+		this.cgpa = cgpa;
+	}
+	@Override
+	public String toString() {
+		return "Student [roll=" + roll + ", name=" + name + ", branch=" + branch + ", cgpa=" + cgpa + "]";
+	}
+	@Override
+	public int hashCode() {
+		return Objects.hash(roll);
+	}
+	@Override
+	public boolean equals(Object obj) {
+		
+		Student other = (Student) obj;
+		return this. roll == other.roll;
+	}
+	
+}

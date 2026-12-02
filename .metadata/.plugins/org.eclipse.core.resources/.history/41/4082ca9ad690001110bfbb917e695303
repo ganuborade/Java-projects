@@ -1,0 +1,13 @@
+package com.priblaokque;
+
+import java.util.PriorityQueue;
+
+public class PriBlockQu 
+{
+	PriorityQueue<Integer> queue=new PriorityQueue<Integer>();
+	public static void main(String[] args) 
+	{
+		Thread produser=new Thread();
+	}
+
+}

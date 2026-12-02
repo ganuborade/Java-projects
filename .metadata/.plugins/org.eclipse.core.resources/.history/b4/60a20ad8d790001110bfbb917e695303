@@ -1,0 +1,39 @@
+package com.priblaokque;
+
+import java.util.PriorityQueue;
+import java.util.concurrent.PriorityBlockingQueue;
+
+public class PriBlockQu 
+{
+	static PriorityBlockingQueue<Integer> queue=new PriorityBlockingQueue<Integer>();
+	public static void main(String[] args) throws InterruptedException 
+	{
+		Thread produser=new Thread(()->
+		{
+			for(int i=1;i<5;i++)
+			{
+				System.out.println(i+" is added");
+				queue.put(i);
+				
+			}
+		});
+		
+		produser.start();
+		
+		Thread consumer=new Thread(()->
+		{
+			for(int i=1;i<6;i++)
+			{
+				
+				try {
+					System.out.println(queue.take()+" is consumed");
+				} catch (InterruptedException e) {
+					
+					e.printStackTrace();
+				}
+			}
+		});
+		consumer.start();
+	}
+
+}

@@ -1,0 +1,9 @@
+package com.que;
+
+public class QueDemo 
+{
+	public static void main(String[] args) {
+		
+	}
+
+}

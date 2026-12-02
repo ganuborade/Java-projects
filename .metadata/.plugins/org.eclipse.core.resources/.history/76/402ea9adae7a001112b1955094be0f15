@@ -1,0 +1,28 @@
+package opps;
+import java.util.*;
+public class OppasEx {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		
+		add(10,20,30);
+		
+		
+		sc.close();
+	}
+	
+	public static int add(int a)
+	{
+		return a;
+	}
+	
+	public static void add(int a,int b)
+	{
+		System.out.println("Addition"+(a+b));
+	}
+	
+	public static void add(int a,int b,int c)
+	{
+		System.out.println("Addition: "+(a+b+c));
+	}
+}
